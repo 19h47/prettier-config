@@ -4,16 +4,14 @@
 
 ## Installation
 
-### yarn
-
 ```sh
-yarn install 19h47/prettier-config
+pnpm add -D @19h47/prettier-config
 ```
 
 If you don't have it installed already, also install `prettier` as a devDependency.
 
 ```sh
-yarn install --dev prettier
+pnpm add -D prettier
 ```
 
 ## Usage
