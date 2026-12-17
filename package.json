@@ -25,6 +25,7 @@
 		"prettier": "^3.0.3"
 	},
 	"scripts": {
-		"deploy": "npm login && npm publish"
-	}
+		"release": "pnpm publish"
+	},
+	"packageManager": "pnpm@12.8.1"
 }
